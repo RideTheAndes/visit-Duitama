@@ -1,0 +1,13 @@
+# Netlify NO publica la web: eso lo hace GitHub Pages (.github/workflows/pages.yml).
+#
+# - Vista previa de cada PR: la carpeta sitio/, para revisarla antes de mezclar.
+# - Producción (visitduitama.netlify.app): solo redirige a visitduitama.com.
+#
+# Sin este archivo, Netlify publicaba la raíz del repo, con los borradores a la vista.
+
+[build]
+  command = ""
+  publish = "sitio"
+
+[context.production]
+  publish = "tools/netlify-redireccion"

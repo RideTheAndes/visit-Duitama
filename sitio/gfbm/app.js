@@ -228,7 +228,7 @@
       L.marker(SALIDA, { icon: icono('#12131A', '★'), zIndexOffset: 1000 }).addTo(mapa)
         .bindPopup('<b>Salida y meta</b><br>Frente a la Cámara de Comercio, Transversal 19 # 23-141<br><a href="' + gmaps(SALIDA[0], SALIDA[1]) + '" target="_blank" rel="noopener">Cómo llegar a pie</a>');
       LUGARES.forEach(function (l) {
-        L.marker([l.lat, l.lon], { icon: icono(l.color || '#A8461F', l.letra || '•') }).addTo(mapa)
+        L.marker([l.lat, l.lon], { icon: icono(l.color || '#3341F0', l.letra || '•') }).addTo(mapa)
           .bindPopup('<b>' + l.nombre + '</b>' + (l.texto ? '<br>' + l.texto : '') + '<br><a href="' + gmaps(l.lat, l.lon) + '" target="_blank" rel="noopener">Cómo llegar</a>');
       });
     }).catch(function () {

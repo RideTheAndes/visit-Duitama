@@ -1,0 +1,44 @@
+/* Visit Duitama · identidad «Destino» (Sergio, 3 oct 2026).
+   Fuente única de color y letra. Los roles y sus contrastes: docs/IDENTIDAD.md.
+   Las páginas de sitio/ copian este bloque para cargar sin otra petición;
+   tools/revisar.mjs falla si la copia se desvía. */
+:root{
+  /* Marca */
+  --ultramar:#3341F0;
+  --ultramar-700:#272CCF;
+  --ultramar-100:#E6EDFF;
+  --ultramar-50:#F4F7FF;
+  --maiz:#FFC93C;
+
+  /* Neutros */
+  --tinta:#12131A;
+  --apagado:#4B4F63;
+  --borde:#E3E5EE;
+  --suave:#F2F3F7;
+  --blanco:#fff;
+
+  /* Avisos y datos sin confirmar */
+  --alerta:#ED1C24;
+  --alerta-texto:#A3121A;
+  --alerta-fondo:#FDEDEE;
+  --pendiente:#8A6A00;
+
+  /* Bandera de Duitama: solo el punto de «visit·duitama» y el favicon */
+  --b-verde:#01A350;
+  --b-negro:#1A1A1A;
+  --b-rojo:#ED1C24;
+
+  /* Letra */
+  --letrero:Ultra,"Rockwell Extra Bold",Georgia,serif;
+  --texto:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --radio:16px;
+
+  /* Roles que las páginas nuevas usan por nombre */
+  --dato-texto:var(--ultramar-700);
+  --dato-fondo:var(--ultramar-100);
+  --compra:var(--maiz);
+  --compra-texto:var(--tinta);
+  --foco-claro:var(--ultramar);
+  --foco-oscuro:var(--maiz);
+}

@@ -1,10 +1,10 @@
 # Publica la carpeta sitio/ en GitHub Pages (visitduitama.com).
-# Solo sitio/: las exploraciones de la landing y los documentos no se publican.
+# Solo sitio/: el archivo, la marca y los documentos no se publican.
 name: Publicar sitio
 
 on:
   push:
-    branches: [main, piloto-gfbm]
+    branches: [main]
     paths: ['sitio/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
