@@ -12,6 +12,16 @@ importante la línea de merchandising».*
 El orden entre 2 y 3 es una propuesta, no una decisión: el merchandising es vender un producto propio, y las
 experiencias dependen de aliados, cupos y requisitos de turismo.
 
+## En qué idioma
+
+**Primero en inglés.** Decisión de Sergio, 27 de diciembre de 2026: la idea es ser pioneros en el nicho del turismo en
+inglés en la región. En octubre la guía se publicó en español para facilitarles las cosas a los acompañantes del Gran
+Fondo; fue una excepción, no la regla.
+
+- La guía permanente se escribe en inglés y luego se traduce al español. `/gfbm/` sigue en español.
+- Los dos juegos van en inglés.
+- Los nombres de calles, lugares y comidas no se traducen: se explican.
+
 ## Qué cambia desde ya
 
 - Ninguna página dice que Visit Duitama «no vende». Hoy simplemente no hay nada a la venta.

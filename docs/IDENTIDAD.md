@@ -70,6 +70,11 @@ una letra monoespaciada aparte. La frase cálida, si hay una, va en Hanken itál
 Las dos letras permiten uso comercial e impresión: Hanken Grotesk es OFL y Ultra es Apache 2.0 (repositorio
 de Google Fonts, consultado el 27 dic 2026).
 
+## Voz
+
+**Inglés primero, español después** (Sergio, 27 dic 2026). Los nombres de lugares y comidas van en español en las dos
+versiones: «Plaza de Mercado», «almojábana», «ruana». La primera vez se explican en pocas palabras.
+
 ## Piezas propias
 
 - **visit·duitama**: Hanken 900 en minúsculas. El punto es la bandera de Duitama (mitad verde, cuarto

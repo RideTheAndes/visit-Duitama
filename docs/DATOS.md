@@ -14,6 +14,9 @@ la página y anotado aquí. Lo del Gran Fondo 2026 está en `PILOTO-GFBM-2026.md
 | La Cedrela del parque | Más de 200 años y más de 20 m | Sergio, 13 ago 2026 |
 | Altitud | 2.531 m en la salida del Gran Fondo | Track oficial `GranFondo2026.gpx` |
 | Curva del Divino Niño, ubicación | 5.857265, -73.025647 | Sergio, 3 oct 2026 |
+| Rutas nacionales en Duitama | La 55 llega de Paipa; en la Carrera 42 empieza la 62, hacia Sogamoso | Sergio, 27 dic 2026, y OpenStreetMap (© colaboradores de OpenStreetMap) |
+| Alto de Santa Ana | En el km 8 de la vía a Charalá, vereda Siratá | Sergio, 27 dic 2026; OpenStreetMap ubica Santa Ana en 5.86095, -73.05952 |
+| Meta del Gran Fondo | El tiempo se cierra en el Alto del Cogollo; después se cruza un arco simbólico en la Cámara de Comercio | Sergio, 27 dic 2026 |
 | Dominio | visitduitama.com, en línea | Verificado el 27 dic 2026 |
 
 ## Corregidos
@@ -28,6 +31,7 @@ la página y anotado aquí. Lo del Gran Fondo 2026 está en `PILOTO-GFBM-2026.md
 
 | Dato | Cómo se confirma |
 |---|---|
+| Punto exacto donde la 55 pasa a ser la 62 | Sergio lo ubica después del semáforo de la 42 con Camilo Torres; OpenStreetMap, en el cruce de la 42 con la Circunvalar. Falta INVÍAS |
 | Bogotá a Duitama por carretera: unos 188 km | Cálculo con OSRM desde un punto aproximado de la Terminal del Norte; falta un dato oficial |
 | Bus desde Bogotá: duración, frecuencia y tarifa | Taquilla o web de las flotas |
 | Día principal de mercado y si solo reciben efectivo | Administración de la plaza |

@@ -35,7 +35,9 @@ visitduitama.com y la identidad que comparten los tres repos (`visit-Duitama`, `
    y no publiques precios ni botones de compra hasta que haya producto.
 3. **Nada inventado**: ni horarios, ni precios, ni distancias, ni citas, ni testimonios. Sin fuente va marcado
    «por confirmar» y anotado en `docs/DATOS.md`.
-4. **Español primero.** El inglés viene después.
+4. **Inglés primero.** Visit Duitama quiere ser pionera del turismo en inglés en la región (Sergio, 27 dic 2026). El
+   español es la segunda versión. La guía del Gran Fondo salió en español para los acompañantes, y así se queda. Los
+   nombres de lugares y comidas van siempre en español.
 5. Nunca la abreviatura «VD» ni el prefijo `vd-`.
 6. El repo es público: nada de contraseñas, llaves, teléfonos personales, cédulas ni datos de corredores.
 7. Marcas, logos, fotos y personas de otros, solo con permiso.

@@ -20,7 +20,8 @@ experiencia de acompañantes» (nivel 1, MVP): práctica 1 (tiempos de paso y ll
    solo, nube gris) apuntando a GitHub Pages.
 3. **Identidad propia, decidida con Sergio el 3 oct (tarde), tras cuatro rondas en el lienzo «Identidad Visit Duitama»** (https://claude.ai/artifact/QQNrHtWGQD7gF6yFDWfEfp). Dirección G «Destino» (como Visit Bogotá: foto, titular con la búsqueda, buscador, categorías, tarjetas): ultramar #3341F0 + maíz #FFC93C, tinta #12131A. Hanken Grotesk para leer y **Ultra** para el letrero «DUITAMA» con la base en arco (guiño al UTAH de Visit Utah, pero como texto: Google lo lee) y las cifras grandes. La bandera de Duitama (Acuerdo 022 de 1961: verde mitad, negro y rojo cuartos; tonos del escudo de Wikimedia #01A350 / #1A1A1A / #ED1C24) solo como el punto de «visit·duitama» y el favicon. Las almenas de la torre del escudo separan secciones. El rojo de la bandera marca los avisos (vías cerradas). Deja atrás el BRIEF (terracota, Fraunces, Plex Mono) y la estética del GFBM. El piloto salió sin botón de compra, porque en ese momento Visit Duitama solo orientaba (se citaron la Ley 300/1996 y la Ley 2068/2020). **Actualizado el 27 dic 2026:** hoy orienta y después también venderá, con el merchandising como línea importante; ver `PRODUCTO.md`.
 4. **Español primero.** El 70 % del público del GFBM es de Bogotá (Plausible, sep 2026). El inglés
-   del BRIEF queda para la landing definitiva.
+   del BRIEF queda para la landing definitiva. **Aclarado el 27 dic 2026:** esto valió para el piloto; la marca es
+   primero en inglés. Ver `PRODUCTO.md`.
 5. **Analítica**: Cloudflare Web Analytics, sitio `visitduitama.com` (sin cookies, solo páginas vistas).
    Los atajos `/qr`, `/ig`, `/web` y `/kit` redirigen a `/gfbm/` y cuentan cada uno como página
    propia: así se sabe de dónde llega la gente sin parámetros.
