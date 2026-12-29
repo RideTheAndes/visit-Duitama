@@ -29,6 +29,19 @@ Fondo; fue una excepción, no la regla.
 - La identidad ya tiene el botón de compra definido (`docs/IDENTIDAD.md`).
 - Los juegos no venden nada por dentro. Pueden enlazar a la tienda cuando exista.
 
+## Merchandising: qué se propone (28 dic 2026)
+
+Hay un estudio completo en un repo privado. Es una **propuesta**; todavía no hay producto, precio ni fecha de venta.
+
+- **Se empieza pequeño y por pasos.** Primero una prueba con piezas de papel; solo si desconocidos compran se hace la
+  primera colección.
+- **Parte se cose en Duitama y parte se compra.** Cada etiqueta dice la verdad: lo comprado dice «diseñado en Duitama»,
+  nunca «hecho en Duitama».
+- **Cada pieza cuenta un dato verificado** de `docs/DATOS.md` o con su fuente. Nada de escudo, bandera, marcas de otros ni
+  caras sin permiso.
+- **No frena lo demás.** La guía en inglés, el Instagram y los juegos siguen primero.
+- **La web no cambia todavía.** Ni tienda, ni botón de compra, ni «próximamente» hasta que haya producto.
+
 ## Preguntas que hay que cerrar antes de vender
 
 **Merchandising**
